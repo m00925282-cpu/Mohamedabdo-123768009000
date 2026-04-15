@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>💖 My Love YouTube</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #ff4d6d;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+}
+
+img {
+    width: 90px;
+    border-radius: 50%;
+    margin: 10px auto;
+    display: block;
+}
+
+/* الباسورد */
+.login {
+    text-align: center;
+}
+
+input, button {
+    padding: 10px;
+    margin: 6px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+}
+
+/* الفيديو الكبير */
+#mainVideo {
+    width: 95%;
+    max-width: 700px;
+    margin: 10px auto;
+    display: none;
+    border-radius: 12px;
+}
+
+/* قائمة الفيديوهات */
+.list {
+    display: none;
+    padding: 10px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    background: #222;
+    margin: 10px;
+    padding: 8px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.item:hover {
+    background: #ff4d6d;
+}
+
+.thumb {
+    width: 120px;
+    height: 70px;
+    border-radius: 10px;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+/* مكان الكتابة */
+.commentBox {
+    text-align: center;
+    margin: 15px;
+    display: none;
+}
+
+textarea {
+    width: 80%;
+    height: 80px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+
+/* نص الكلام */
+#loveText {
+    margin-top: 10px;
+    color: #ff85a2;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>💖 My Love YouTube</header>
+
+<img src="photo.jpg">
+
+<div class="login">
+    <input type="password" id="pass" placeholder="password">
+    <button onclick="check()">دخول</button>
+    <p id="msg"></p>
+</div>
+
+<!-- الفيديو الكبير -->
+<video id="mainVideo" controls></video>
+
+<!-- مكان الكتابة -->
+<div class="commentBox" id="commentBox">
+    <h3>مبقتش عايز حد غيرك من الدنيا . ا الضحكه منك تفتح الف باب مقفول انتي حياتي ودنيتي كلها دنيتي مش بتحلي غير بيكي ومعاكي  ربنا يخليكي ليا وميحرمنيش منك ابدا ياروح قلبي في كل لحظه جنبك بحمد ربنا انو رزقني بيكي ي احلي عوض ربنا ليا انتي بجد العوض الجميل بعد عوض سنين وانتي اكتررر وحده انا حبيتها بيجد  ومكدبش وقول كلمت قبلك بس محستش بالحب غير وانا معاكي عشان انتي مش مخليني عاوز حاجه وديما واقفه جنبي وانا ببقي بكلمك بحس الدنيا كلها ضحكالي وطبعا عارفه اني ظهرك وسندك وديما جنبك وانشاء لاخر العمر ي نور عيني  واانا والله لو جيت ف يوم وزعلتك ده بيبقي غصب عني وانا ووالله بخاف علي زعلك عشان مليش غيرك ف الدنيا ديي وده كله عشان بحبك وممكن يكون كمان بحبك ااكترر من نفسي  وانا والله معمري ما هفرط فيكي عشان لو لفيت الدنيا دي كلها مش هلاقي حد زيك بيحبني كده ونفسي بيجد تفضلي معايا عشان لو جاه يوم وانتي مش معايا فيه همووت بيجد انا حياتي هتقف عليكي اصلا لان انتي طيبه ومتربيه اكتررر من المره مليون وانا والله مليش غيرك وبخاف عليكي اووووي وبغيررر اووووي بس مش بحب ابين حاجه ولا بحب اسالك علي حاجه عشان ثقتي فيكي كبيره اووووي وعارف انك بتحبيني زي منا بحبك كده انتي بقيتي كل حياتي والله وكمان بحب ضحكتك بتنور حياتي ومش حياتي انا بس حياه كل الناس تقريبا واعرفك مش من وقت كبير بس حبيتك اووووي بجد بقيتي مصر السعاده ف حياتي بفرح اووووي لمجرد اني بكلمك وديما لو احتجتيني هتلاقيني جنبك بباكي واخوكي وابنك وسندك في كل حاجه ويوم عن يوم حياتي بتحلو لمجرد انتي فيها ده انا مشوفتش حد زيك ولا هشوف بجد ضحكتك زي ماهيه بتنور وشك ف هيه بتنور حياتي دخلتي قلبي بسرعه جدا وبقيتي بتشكلي جزء كبير ف حياتيوبعدين حبي ليكي مش كلام يتقال ولا حروف بتتكتب حبي ليكي مفيش يقدر يلمها  حاجه بدات من اول ماعيوني شافت صورتك وقلبي دق وانا بكلمك اول مره وقولتيلي بحبك كان اجمل يوم ساعتها وكنتي السببب اني احب الدنيا  انتي مش مجرد حد في حياتي انتي الحياه نفسها انتي الامان الا كنت بدور عليه وسط الزحمه الحضن الا لما الدنيا تضيق بحس انو محاوطني انا مش بحبك بس انا متعلق بيكي  كل يوم بيمر بيا وانا معاكي بحس ان ربنا اداني اجمل هديه عوض رب السما ع الارض وعاوز اقولك انا مش بس بحبك انا بعشقك ولو في كلام يوصف حبي ليكي او يوصف حتي ربع حبي ليكي انا بحبك لدرجتت اني مستعد اعمل ايه حاجه او اخسر اي حاجه عشان نفضل مع بعض وحتي لو الدنيا كلها قالت مستحيل افضل احاول عشان انتي ليا انا وبس وانا عارف ان ف النهايه حبنا هوه الا هيفور وعارف ان ربنا حاسس بيا وعارف انتي بالنسبالي  وربنا شايف اكيد انا بحبك ازاي وانتي بالنسبه لياا اييي انتي اصلا حياتي بقت حلوه بسببك انتي وجودك خلاني ارجع واحب الحياه  حبيت حياتي عشان انتي فيها وكل يوم بدعي ربنا انو يحفظك ليا ويحميكي ويبعد عنك اي حاجه وحشه ربنا يخليكي ليا وميحرمنيش منك ابدا ياقلبي بحبك اوى بجد ي بنوتي ي قمرر  </h3>
+
+    <textarea id="textBox" placeholder="اكتب هنا علشان تضيف كلامك 💖"></textarea>
+
+    <button onclick="showText()">عرض الكلام</button>
+
+    <p id="loveText"></p>
+</div>
+
+<!-- قائمة الفيديوهات -->
+<div class="list" id="list">
+
+    <div class="item" onclick="playVideo('video1.mp4')">
+        <img class="thumb" src="thumb1.jpg">
+        <div>🎬 فيديو 1 - ذكرياتنا 💖</div>
+    </div>
+
+    <div class="item" onclick="playVideo('video2.mp4')">
+        <img class="thumb" src="thumb2.jpg">
+        <div>🎬 فيديو 2 - وحشتيني 💔</div>
+    </div>
+
+    <div class="item" onclick="playVideo('video3.mp4')">
+        <img class="thumb" src="thumb3.jpg">
+        <div>🎬 فيديو 3 - حبنا ✨</div>
+    </div>
+
+    <div class="item" onclick="playVideo('video4.mp4')">
+        <img class="thumb" src="thumb4.jpg">
+        <div>🎬 فيديو 4 - لحظاتنا 💕</div>
+    </div>
+
+</div>
+
+<!-- صوت -->
+<audio id="music" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+let allowed = false;
+let video = document.getElementById("mainVideo");
+let music = document.getElementById("music");
+
+/* باسورد */
+function check(){
+    let p = document.getElementById("pass").value;
+
+    if(p === "نيره"){
+        allowed = true;
+        document.getElementById("msg").innerText = "❤️ تم الدخول";
+
+        document.getElementById("mainVideo").style.display = "block";
+        document.getElementById("list").style.display = "block";
+        document.getElementById("commentBox").style.display = "block";
+
+        music.play();
+
+    } else {
+        document.getElementById("msg").innerText = "❌ غلط";
+    }
+}
+
+/* تشغيل فيديو */
+function playVideo(src){
+    if(!allowed){
+        alert("🔐 ادخل الباسورد الأول");
+        return;
+    }
+
+    video.src = src;
+    video.play();
+}
+
+/* عرض الكلام */
+function showText(){
+    let text = document.getElementById("textBox").value;
+    document.getElementById("loveText").innerText = text;
+}
+
+</script>
+
+</body>
+</html>
